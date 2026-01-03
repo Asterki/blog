@@ -1,0 +1,53 @@
+/* custom.css - override/extend PaperMod styles */
+:root {
+  --accent: #e11d48; /* rose-600 */
+  --accent-600: #be123c;
+  --card-bg: #ffffff;
+  --card-border: rgba(226,232,240,0.6);
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+/* hero gradient background */
+.hero {
+  background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(254,242,242,0.8));
+  border-radius: 1rem;
+  padding: 1rem;
+}
+
+/* card */
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 1rem;
+  box-shadow: 0 6px 18px rgba(15,23,42,0.06);
+}
+
+/* action buttons */
+.btn-accent {
+  background: var(--accent);
+  color: #fff;
+  border: 2px solid var(--accent);
+}
+.btn-accent:hover {
+  background: transparent;
+  color: var(--accent);
+}
+
+/* responsive small tweaks */
+@media (min-width: 1024px) {
+  .hero { padding: 2rem; }
+}
+
+
+/* Example in assets/css/custom.css */
+:root {
+  --accent: #e11d48;          /* Primary accent */
+  --accent-600: #be123c;      /* Darker hover */
+  --accent-700: #9f1239;      /* Optional even darker */
+  --bg-card: #ffffff;          /* Card background */
+  --border-card: rgba(226,232,240,0.6); /* Card border */
+}
+

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title></title>
+    <title>Blog on Asterki Blog</title>
     <link>//localhost:1313/</link>
-    <description>Recent content on </description>
-    <generator>Hugo -- 0.154.2</generator>
-    <language>en</language>
+    <description>Recent content in Blog on Asterki Blog</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <copyright>&lt;a href=&#34;https://creativecommons.org/licenses/by-nc/4.0/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CC BY-NC 4.0&lt;/a&gt;</copyright>
     <lastBuildDate>Thu, 01 Jan 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="//localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fewqjioirst post</title>
+      <link>//localhost:1313/aae/</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/aae/</guid>
+      <description>&lt;p&gt;This is the first blog post.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>First post</title>
       <link>//localhost:1313/posts/first-post/</link>
